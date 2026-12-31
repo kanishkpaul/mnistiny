@@ -1,0 +1,520 @@
+{"id": "7147d9eb099e", "L": 337, "f": 99, "c": 4, "K": 10, "seed": 1, "clean": 98.976, "dist": 98.526, "test": 9897}
+{"id": "1e4681d2bf15", "L": 337, "f": 99, "c": 4, "K": 10, "seed": 1, "clean": 99.016, "dist": 98.549, "test": 9909}
+{"id": "1c8fac4e0584", "L": 337, "f": 99, "c": 4, "K": 10, "seed": 5, "clean": 99.025, "dist": 98.463, "test": 9902}
+{"id": "12cc51d5436b", "L": 337, "f": 99, "c": 4, "K": 10, "seed": 5, "clean": 99.062, "dist": 98.545, "test": 9901}
+{"id": "f4927a270a27", "bytes": 397, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.885, "dist": 98.261, "test": 1782, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "bca2b4aa7f0d", "bytes": 397, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.835, "dist": 98.239, "test": 934, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "0575a2a97e4d", "bytes": 397, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.908, "dist": 98.339, "test": 1686, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "9492efe795ad", "bytes": 397, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.867, "dist": 98.272, "test": 1089, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "6011340c4a75", "bytes": 397, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.868, "dist": 98.224, "test": 674, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "a923f57e52c4", "bytes": 357, "nf": 5, "lens": [100, 80, 80], "seed": 1, "clean": 98.767, "dist": 98.043, "test": 1791, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "d0fcdc358f50", "bytes": 357, "nf": 5, "lens": [100, 80, 80], "seed": 1, "clean": 98.675, "dist": 98.023, "test": 1576, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "332d99e7e69f", "bytes": 357, "nf": 5, "lens": [100, 80, 80], "seed": 1, "clean": 98.663, "dist": 98.017, "test": 924, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "d0f02a44bc14", "bytes": 296, "nf": 5, "lens": [100, 100], "seed": 1, "clean": 98.463, "dist": 97.686, "test": 501, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "1388b8493f45", "bytes": 296, "nf": 5, "lens": [100, 100], "seed": 1, "clean": 98.42, "dist": 97.683, "test": 516, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "2ada3312f1f4", "bytes": 296, "nf": 5, "lens": [100, 100], "seed": 1, "clean": 98.302, "dist": 97.483, "test": 790, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "4e2965b18745", "bytes": 337, "nf": 5, "lens": [80, 80, 80], "seed": 1, "clean": 98.562, "dist": 97.889, "test": 533, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "e7ce76e6e600", "bytes": 337, "nf": 5, "lens": [80, 80, 80], "seed": 1, "clean": 98.537, "dist": 97.802, "test": 1312, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "67ff38a1dc2e", "bytes": 337, "nf": 5, "lens": [80, 80, 80], "seed": 1, "clean": 98.498, "dist": 97.754, "test": 465, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "49223b23ef18", "bytes": 398, "nf": 5, "lens": [75, 75, 75, 75], "seed": 1, "clean": 98.808, "dist": 98.19, "test": 417, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "f5fd0585e314", "bytes": 398, "nf": 5, "lens": [75, 75, 75, 75], "seed": 1, "clean": 98.758, "dist": 98.103, "test": 619, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "9cba9f19b543", "bytes": 398, "nf": 5, "lens": [75, 75, 75, 75], "seed": 1, "clean": 98.698, "dist": 98.095, "test": 508, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "7873edf94cbb", "bytes": 378, "nf": 5, "lens": [100, 60, 60, 60], "seed": 1, "clean": 98.745, "dist": 98.068, "test": 1391, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "8945ab0e9004", "bytes": 378, "nf": 5, "lens": [100, 60, 60, 60], "seed": 1, "clean": 98.672, "dist": 98.096, "test": 1717, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "51317bb6eb2c", "bytes": 378, "nf": 5, "lens": [100, 60, 60, 60], "seed": 1, "clean": 98.713, "dist": 97.988, "test": 532, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "8e0477c86732", "bytes": 399, "nf": 5, "lens": [100, 50, 50, 50, 50], "seed": 1, "clean": 98.767, "dist": 98.13, "test": 1016, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "59ff94696d12", "bytes": 399, "nf": 5, "lens": [100, 50, 50, 50, 50], "seed": 1, "clean": 98.73, "dist": 98.081, "test": 2099, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "9c1ebe200551", "bytes": 399, "nf": 5, "lens": [100, 50, 50, 50, 50], "seed": 1, "clean": 98.713, "dist": 98.095, "test": 1491, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "6d38ff0ea8f6", "bytes": 384, "nf": 6, "lens": [144, 144], "seed": 1, "clean": 98.845, "dist": 98.231, "test": 618, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "2226880557ad", "bytes": 384, "nf": 6, "lens": [144, 144], "seed": 1, "clean": 98.823, "dist": 98.229, "test": 983, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "5d04885112f8", "bytes": 384, "nf": 6, "lens": [144, 144], "seed": 1, "clean": 98.785, "dist": 98.155, "test": 1404, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "a4da60b863a9", "bytes": 401, "nf": 6, "lens": [144, 100, 60], "seed": 1, "clean": 98.947, "dist": 98.334, "test": 400, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "f4082b953653", "bytes": 401, "nf": 6, "lens": [144, 100, 60], "seed": 1, "clean": 98.868, "dist": 98.314, "test": 458, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "34aca2e4679e", "bytes": 401, "nf": 6, "lens": [144, 100, 60], "seed": 1, "clean": 98.798, "dist": 98.301, "test": 1361, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "152256236204", "bytes": 397, "nf": 6, "lens": [100, 100, 100], "seed": 1, "clean": 98.857, "dist": 98.193, "test": 870, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "bd63dfe3e128", "bytes": 397, "nf": 6, "lens": [100, 100, 100], "seed": 1, "clean": 98.84, "dist": 98.152, "test": 568, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "56403f226787", "bytes": 397, "nf": 6, "lens": [100, 100, 100], "seed": 1, "clean": 98.758, "dist": 98.137, "test": 790, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "558edbf95641", "bytes": 296, "nf": 5, "lens": [100, 100], "seed": 1, "clean": 98.407, "dist": 97.65, "test": 1025, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "12eee12c4e45", "bytes": 296, "nf": 5, "lens": [100, 100], "seed": 1, "clean": 98.353, "dist": 97.582, "test": 1787, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "1b44c44f0e1b", "bytes": 296, "nf": 5, "lens": [100, 100], "seed": 1, "clean": 98.35, "dist": 97.586, "test": 1436, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "1718f7877465", "bytes": 397, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.922, "dist": 98.292, "test": 210, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "82bf0edb8b6e", "bytes": 397, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.867, "dist": 98.265, "test": 1341, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "2314402c48ca", "bytes": 397, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.877, "dist": 98.237, "test": 1650, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "cc83b0f7e2b7", "bytes": 357, "nf": 5, "lens": [100, 80, 80], "seed": 1, "clean": 98.697, "dist": 97.984, "test": 525, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "45d1bc63da83", "bytes": 357, "nf": 5, "lens": [100, 80, 80], "seed": 1, "clean": 98.678, "dist": 97.976, "test": 931, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "6c21f5931f2d", "bytes": 357, "nf": 5, "lens": [100, 80, 80], "seed": 1, "clean": 98.63, "dist": 97.979, "test": 590, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "9a804cbb8a13", "bytes": 384, "nf": 6, "lens": [144, 144], "seed": 1, "clean": 98.865, "dist": 98.248, "test": 1004, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "1fbf0198e878", "bytes": 384, "nf": 6, "lens": [144, 144], "seed": 1, "clean": 98.788, "dist": 98.204, "test": 1041, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "7af4160cdbf2", "bytes": 384, "nf": 6, "lens": [144, 144], "seed": 1, "clean": 98.735, "dist": 98.068, "test": 696, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "eab0447f9014", "bytes": 397, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 99.003, "dist": 98.456, "test": 1193, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "09b7f7e6a50c", "bytes": 397, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 99.013, "dist": 98.435, "test": 1170, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "364e67154adf", "bytes": 397, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.988, "dist": 98.429, "test": 1692, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "7cb0a5d732f5", "bytes": 397, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 99.03, "dist": 98.458, "test": 491, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "87758f79c171", "bytes": 397, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 99.023, "dist": 98.45, "test": 902, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "da91f14b9fe6", "bytes": 397, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.985, "dist": 98.433, "test": 876, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "692469eacba1", "bytes": 397, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.967, "dist": 98.369, "test": 567, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "9e01d8eacebe", "bytes": 397, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.958, "dist": 98.372, "test": 600, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "ceda641df5d5", "bytes": 397, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.962, "dist": 98.362, "test": 1195, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "45a50860d569", "bytes": 397, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.918, "dist": 98.444, "test": 966, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "be0daa380d2f", "bytes": 397, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.915, "dist": 98.444, "test": 322, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "3f484e7d6810", "bytes": 397, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.898, "dist": 98.408, "test": 702, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "a8095d6f7de1", "bytes": 367, "nf": 5, "lens": [100, 90, 80], "seed": 1, "clean": 98.945, "dist": 98.368, "test": 1004, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "ab4514430ff1", "bytes": 367, "nf": 5, "lens": [100, 90, 80], "seed": 1, "clean": 98.885, "dist": 98.299, "test": 1036, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "a0b394cf45c8", "bytes": 367, "nf": 5, "lens": [100, 90, 80], "seed": 1, "clean": 98.875, "dist": 98.264, "test": 974, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "4f89e51d628e", "bytes": 360, "nf": 6, "lens": [144, 120], "seed": 1, "clean": 98.842, "dist": 98.234, "test": 564, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "d80f906363ed", "bytes": 360, "nf": 6, "lens": [144, 120], "seed": 1, "clean": 98.842, "dist": 98.209, "test": 1341, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "cc13dc1cef37", "bytes": 360, "nf": 6, "lens": [144, 120], "seed": 1, "clean": 98.792, "dist": 98.195, "test": 874, "invalid": "scored with the wrong front end by mistake, says nothing about the file"}
+{"id": "abc9c619aaea", "bytes": 392, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.94, "dist": 98.397, "test": 9892}
+{"id": "993edfb872c9", "bytes": 392, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.838, "dist": 98.4, "test": 9866}
+{"id": "b0394693d334", "bytes": 392, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.853, "dist": 98.344, "test": 9879}
+{"id": "17bf61307abd", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 1, "clean": 98.792, "dist": 98.28, "test": 9872}
+{"id": "118860152127", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 1, "clean": 98.763, "dist": 98.315, "test": 9856}
+{"id": "ced1b9b62d98", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 1, "clean": 98.745, "dist": 98.252, "test": 9873}
+{"id": "fb2907644bf9", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 3, "clean": 98.86, "dist": 98.357, "test": 9890}
+{"id": "080351c6a559", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 3, "clean": 98.86, "dist": 98.346, "test": 9880}
+{"id": "7cba838c5772", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 3, "clean": 98.862, "dist": 98.314, "test": 9878}
+{"id": "85c88a4aebb3", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 4, "clean": 98.93, "dist": 98.347, "test": 9875}
+{"id": "0fdfc461cc17", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 4, "clean": 98.905, "dist": 98.371, "test": 9849}
+{"id": "48dfe7fb2150", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 4, "clean": 98.878, "dist": 98.403, "test": 9886}
+{"id": "44f398ab1217", "bytes": 372, "nf": 5, "lens": [100, 100, 80], "seed": 5, "clean": 98.913, "dist": 98.424, "test": 9884}
+{"id": "a87cc2267945", "bytes": 372, "nf": 5, "lens": [100, 100, 80], "seed": 5, "clean": 98.875, "dist": 98.446, "test": 9877}
+{"id": "7f8cb4df7771", "bytes": 372, "nf": 5, "lens": [100, 100, 80], "seed": 5, "clean": 98.888, "dist": 98.397, "test": 9877}
+{"id": "8426f7717dab", "bytes": 372, "nf": 5, "lens": [100, 100, 80], "seed": 6, "clean": 98.95, "dist": 98.442, "test": 9873}
+{"id": "fe9812fcb3c6", "bytes": 372, "nf": 5, "lens": [100, 100, 80], "seed": 6, "clean": 98.925, "dist": 98.455, "test": 9887}
+{"id": "388e9c0c69eb", "bytes": 372, "nf": 5, "lens": [100, 100, 80], "seed": 6, "clean": 98.902, "dist": 98.484, "test": 9878}
+{"id": "17f18eb12cc6", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": "reheat8/1", "clean": 98.897, "dist": 98.339, "test": 9879}
+{"id": "61d46b352b23", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": "reheat8/1", "clean": 98.898, "dist": 98.332, "test": 9884}
+{"id": "7ab46ce6480e", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": "reheat8/1", "clean": 98.89, "dist": 98.337, "test": 9883}
+{"id": "a0a6353ab3bd", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 9, "clean": 98.872, "dist": 98.268, "test": 9857}
+{"id": "02de3c302caa", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 9, "clean": 98.915, "dist": 98.341, "test": 9863}
+{"id": "fe378af1f7ad", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 9, "clean": 98.958, "dist": 98.349, "test": 9868}
+{"id": "9b53804a5cea", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 9, "clean": 98.94, "dist": 98.304, "test": 9872}
+{"id": "72b48b38d987", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 9, "clean": 98.913, "dist": 98.329, "test": 9865}
+{"id": "9fce9e3b151e", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 9, "clean": 98.917, "dist": 98.405, "test": 9868}
+{"id": "6092c3b574c6", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 9, "clean": 98.893, "dist": 98.304, "test": 9872}
+{"id": "57d1b4e8aa3b", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 9, "clean": 98.887, "dist": 98.309, "test": 9861}
+{"id": "12544511bb53", "L": 337, "f": 99, "c": 4, "K": 10, "seed": 0, "clean": 99.102, "dist": 98.628, "test": 9902}
+{"id": "4294b22d9919", "L": 337, "f": 99, "c": 4, "K": 10, "seed": 0, "clean": 99.042, "dist": 98.606, "test": 9900}
+{"id": "fbbe9f32acb6", "L": 337, "f": 99, "c": 4, "K": 10, "seed": 0, "clean": 99.05, "dist": 98.593, "test": 9901}
+{"id": "184dc5d0acec", "L": 337, "f": 99, "c": 4, "K": 10, "seed": 1, "clean": 99.033, "dist": 98.557, "test": 9885}
+{"id": "a6fcb4a1769c", "L": 337, "f": 99, "c": 4, "K": 10, "seed": 1, "clean": 99.025, "dist": 98.563, "test": 9889}
+{"id": "d4a10e512d17", "L": 337, "f": 99, "c": 4, "K": 10, "seed": 1, "clean": 99.025, "dist": 98.558, "test": 9879}
+{"id": "e3a6f83dbfc0", "L": 337, "f": 99, "c": 4, "K": 10, "seed": 2, "clean": 99.087, "dist": 98.64, "test": 9901}
+{"id": "b5860353b5c0", "L": 337, "f": 99, "c": 4, "K": 10, "seed": 2, "clean": 99.082, "dist": 98.632, "test": 9909}
+{"id": "c644e2e5ecad", "L": 337, "f": 99, "c": 4, "K": 10, "seed": 2, "clean": 99.045, "dist": 98.646, "test": 9903}
+{"id": "12053aa79ff8", "L": 337, "f": 99, "c": 4, "K": 10, "seed": 3, "clean": 99.078, "dist": 98.631, "test": 9900}
+{"id": "d3d2678486a6", "L": 337, "f": 99, "c": 4, "K": 10, "seed": 3, "clean": 99.107, "dist": 98.584, "test": 9906}
+{"id": "8d836a471e86", "L": 337, "f": 99, "c": 4, "K": 10, "seed": 3, "clean": 99.078, "dist": 98.595, "test": 9901}
+{"id": "8989b7c98d7d", "L": 337, "f": 99, "c": 4, "K": 10, "seed": 4, "clean": 99.142, "dist": 98.689, "test": 9900}
+{"id": "a48a2cc2a666", "L": 337, "f": 99, "c": 4, "K": 10, "seed": 4, "clean": 99.087, "dist": 98.678, "test": 9902}
+{"id": "441e094f8d46", "L": 337, "f": 99, "c": 4, "K": 10, "seed": 4, "clean": 99.09, "dist": 98.653, "test": 9900}
+{"id": "6d504586cf57", "L": 318, "f": 144, "c": 3, "K": 10, "seed": 0, "clean": 98.975, "dist": 98.5, "test": 9908}
+{"id": "ad0d4ecdb99b", "L": 318, "f": 144, "c": 3, "K": 10, "seed": 0, "clean": 98.98, "dist": 98.455, "test": 9880}
+{"id": "627bf3f6ef4b", "L": 318, "f": 144, "c": 3, "K": 10, "seed": 0, "clean": 98.907, "dist": 98.481, "test": 9906}
+{"id": "79e8fb053c7b", "L": 228, "f": 99, "c": 3, "K": 10, "seed": 0, "clean": 98.758, "dist": 98.154, "test": 9869}
+{"id": "3222ebccd906", "L": 228, "f": 99, "c": 3, "K": 10, "seed": 0, "clean": 98.66, "dist": 98.088, "test": 9868}
+{"id": "0903d1e52be5", "L": 228, "f": 99, "c": 3, "K": 10, "seed": 0, "clean": 98.64, "dist": 98.062, "test": 9880}
+{"id": "639afb6cc2b7", "L": 280, "f": 80, "c": 4, "K": 10, "seed": 0, "clean": 98.857, "dist": 98.307, "test": 9890}
+{"id": "67446e5f8278", "L": 280, "f": 80, "c": 4, "K": 10, "seed": 0, "clean": 98.808, "dist": 98.249, "test": 9879}
+{"id": "eea3e33c86a1", "L": 280, "f": 80, "c": 4, "K": 10, "seed": 0, "clean": 98.753, "dist": 98.204, "test": 9876}
+{"id": "b39bb4c5f876", "L": 370, "f": 80, "c": 5, "K": 10, "seed": 0, "clean": 99.003, "dist": 98.485, "test": 9894}
+{"id": "5ee03e0ad674", "L": 370, "f": 80, "c": 5, "K": 10, "seed": 0, "clean": 98.97, "dist": 98.491, "test": 9894}
+{"id": "52ba22f8d37c", "L": 370, "f": 80, "c": 5, "K": 10, "seed": 0, "clean": 98.957, "dist": 98.496, "test": 9885}
+{"id": "a1a6a9452ec2", "L": 270, "f": 120, "c": 3, "K": 10, "seed": 0, "clean": 98.825, "dist": 98.272, "test": 9877}
+{"id": "b53e4a60fa95", "L": 270, "f": 120, "c": 3, "K": 10, "seed": 0, "clean": 98.817, "dist": 98.279, "test": 9879}
+{"id": "82513392d7c1", "L": 270, "f": 120, "c": 3, "K": 10, "seed": 0, "clean": 98.788, "dist": 98.22, "test": 9870}
+{"id": "ea4a6dbe9e97", "L": 400, "f": 120, "c": 4, "K": 10, "seed": 0, "clean": 99.207, "dist": 98.722, "test": 9915}
+{"id": "48334679d243", "L": 400, "f": 120, "c": 4, "K": 10, "seed": 0, "clean": 99.152, "dist": 98.681, "test": 9907}
+{"id": "eb8f94f4dbd4", "L": 400, "f": 120, "c": 4, "K": 10, "seed": 0, "clean": 99.138, "dist": 98.644, "test": 9908}
+{"id": "66a4340a1129", "L": 446, "f": 99, "c": 5, "K": 10, "seed": 0, "clean": 99.243, "dist": 98.838, "test": 9920}
+{"id": "1282d52fd821", "L": 446, "f": 99, "c": 5, "K": 10, "seed": 0, "clean": 99.197, "dist": 98.807, "test": 9896}
+{"id": "241100c09198", "L": 446, "f": 99, "c": 5, "K": 10, "seed": 0, "clean": 99.21, "dist": 98.79, "test": 9900}
+{"id": "8f879873ad63", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": "reheat6/1", "clean": 98.845, "dist": 98.337, "test": 9875}
+{"id": "45a2dd1edadc", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": "reheat9/1", "clean": 98.813, "dist": 98.293, "test": 9862}
+{"id": "721541ff55b6", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": "reheat9/1", "clean": 98.802, "dist": 98.305, "test": 9872}
+{"id": "54a9e4883d78", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": "reheat9/1", "clean": 98.808, "dist": 98.286, "test": 9861}
+{"id": "e2181ea400d7", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 9, "clean": 98.808, "dist": 98.209, "test": 9860}
+{"id": "47fb052b4868", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 9, "clean": 98.837, "dist": 98.291, "test": 9876}
+{"id": "6edb0357011d", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 9, "clean": 98.807, "dist": 98.255, "test": 9858}
+{"id": "149f4133ec88", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 9, "clean": 98.813, "dist": 98.207, "test": 9876}
+{"id": "cb24cd8dfb64", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 9, "clean": 98.84, "dist": 98.363, "test": 9883}
+{"id": "6f425b961ecf", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 9, "clean": 98.82, "dist": 98.306, "test": 9858}
+{"id": "1d23875a20c4", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 9, "clean": 98.822, "dist": 98.3, "test": 9881}
+{"id": "103a360bab17", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 9, "clean": 98.843, "dist": 98.214, "test": 9859}
+{"id": "1220ecc69ddc", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 9, "clean": 98.805, "dist": 98.264, "test": 9862}
+{"id": "3fb94b372efd", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 9, "clean": 98.837, "dist": 98.303, "test": 9870}
+{"id": "7ad6e000b3bf", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 9, "clean": 98.842, "dist": 98.254, "test": 9867}
+{"id": "73c08eb2bf21", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 12, "clean": 98.835, "dist": 98.406, "test": 9872}
+{"id": "5ef847ece781", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 12, "clean": 98.805, "dist": 98.38, "test": 9877}
+{"id": "0f33de5a5398", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 12, "clean": 98.87, "dist": 98.437, "test": 9863}
+{"id": "03c5f0a20b36", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 12, "clean": 98.847, "dist": 98.413, "test": 9876}
+{"id": "75b9241815c3", "bytes": 352, "nf": 5, "lens": [100, 90, 70], "seed": 12, "clean": 98.812, "dist": 98.377, "test": 9863}
+{"id": "e2a862422237", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.885, "dist": 98.261, "test": 9884}
+{"id": "d300bb9db4b3", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.835, "dist": 98.239, "test": 9888}
+{"id": "37a45a871545", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.908, "dist": 98.339, "test": 9886}
+{"id": "af6e1a6dc378", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.867, "dist": 98.272, "test": 9880}
+{"id": "ced79da7c02c", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.868, "dist": 98.224, "test": 9882}
+{"id": "da4727978a41", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 80, 80], "seed": 1, "clean": 98.767, "dist": 98.043, "test": 9875}
+{"id": "9f551ebddfe8", "fe": "OLD", "bytes": 397, "nf": 5, "lens": [75, 75, 75, 75], "seed": 1, "clean": 98.808, "dist": 98.19, "test": 9889}
+{"id": "806a7fa7f89e", "fe": "OLD", "bytes": 397, "nf": 5, "lens": [75, 75, 75, 75], "seed": 1, "clean": 98.758, "dist": 98.103, "test": 9875}
+{"id": "708134c4f9b4", "fe": "OLD", "bytes": 377, "nf": 5, "lens": [100, 60, 60, 60], "seed": 1, "clean": 98.745, "dist": 98.068, "test": 9901}
+{"id": "05efd83d6821", "fe": "OLD", "bytes": 377, "nf": 5, "lens": [100, 60, 60, 60], "seed": 1, "clean": 98.713, "dist": 97.988, "test": 9859}
+{"id": "e61ec66a54a5", "fe": "OLD", "bytes": 398, "nf": 5, "lens": [100, 50, 50, 50, 50], "seed": 1, "clean": 98.767, "dist": 98.13, "test": 9877}
+{"id": "cde643481f61", "fe": "OLD", "bytes": 398, "nf": 5, "lens": [100, 50, 50, 50, 50], "seed": 1, "clean": 98.73, "dist": 98.081, "test": 9871}
+{"id": "db697ecc9696", "fe": "OLD", "bytes": 398, "nf": 5, "lens": [100, 50, 50, 50, 50], "seed": 1, "clean": 98.713, "dist": 98.095, "test": 9860}
+{"id": "88e6e8df9a18", "fe": "OLD", "bytes": 383, "nf": 6, "lens": [144, 144], "seed": 1, "clean": 98.845, "dist": 98.231, "test": 9882}
+{"id": "57f7c176c312", "fe": "OLD", "bytes": 383, "nf": 6, "lens": [144, 144], "seed": 1, "clean": 98.823, "dist": 98.229, "test": 9875}
+{"id": "191811425f24", "fe": "OLD", "bytes": 383, "nf": 6, "lens": [144, 144], "seed": 1, "clean": 98.785, "dist": 98.155, "test": 9897}
+{"id": "129290784eb9", "fe": "OLD", "bytes": 400, "nf": 6, "lens": [144, 100, 60], "seed": 1, "clean": 98.947, "dist": 98.334, "test": 9888}
+{"id": "31e33153911a", "fe": "OLD", "bytes": 400, "nf": 6, "lens": [144, 100, 60], "seed": 1, "clean": 98.868, "dist": 98.314, "test": 9874}
+{"id": "d35a3d9fa45c", "fe": "OLD", "bytes": 400, "nf": 6, "lens": [144, 100, 60], "seed": 1, "clean": 98.798, "dist": 98.301, "test": 9887}
+{"id": "547be56a2f02", "fe": "OLD", "bytes": 396, "nf": 6, "lens": [100, 100, 100], "seed": 1, "clean": 98.857, "dist": 98.193, "test": 9879}
+{"id": "9358853d9225", "fe": "OLD", "bytes": 396, "nf": 6, "lens": [100, 100, 100], "seed": 1, "clean": 98.84, "dist": 98.152, "test": 9889}
+{"id": "aada346f47a6", "fe": "OLD", "bytes": 396, "nf": 6, "lens": [100, 100, 100], "seed": 1, "clean": 98.758, "dist": 98.137, "test": 9873}
+{"id": "6a9c52e080d1", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.922, "dist": 98.292, "test": 7878, "invalid": "16-weight file decoded with 10 weights by mistake"}
+{"id": "47630c400227", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.867, "dist": 98.265, "test": 8030, "invalid": "16-weight file decoded with 10 weights by mistake"}
+{"id": "e6490b4e8ac0", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.877, "dist": 98.237, "test": 8005, "invalid": "16-weight file decoded with 10 weights by mistake"}
+{"id": "05c6d80623ba", "fe": "OLD", "bytes": 383, "nf": 6, "lens": [144, 144], "seed": 1, "clean": 98.865, "dist": 98.248, "test": 8336, "invalid": "16-weight file decoded with 10 weights by mistake"}
+{"id": "c9e3292711c9", "fe": "OLD", "bytes": 383, "nf": 6, "lens": [144, 144], "seed": 1, "clean": 98.788, "dist": 98.204, "test": 6902, "invalid": "16-weight file decoded with 10 weights by mistake"}
+{"id": "43c9ffa7be0f", "fe": "OLD", "bytes": 383, "nf": 6, "lens": [144, 144], "seed": 1, "clean": 98.735, "dist": 98.068, "test": 7532, "invalid": "16-weight file decoded with 10 weights by mistake"}
+{"id": "e90db187d35a", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 99.003, "dist": 98.456, "test": 9896}
+{"id": "38bfb610c037", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 99.013, "dist": 98.435, "test": 9903}
+{"id": "04aefb97bab3", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.988, "dist": 98.429, "test": 9903}
+{"id": "678cc0418ae3", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 99.03, "dist": 98.458, "test": 9881}
+{"id": "e69e359a1025", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 99.023, "dist": 98.45, "test": 9893}
+{"id": "200839f9c8a9", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.985, "dist": 98.433, "test": 9901}
+{"id": "a345059c3dbe", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.967, "dist": 98.369, "test": 9863}
+{"id": "b0276142eb79", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.958, "dist": 98.372, "test": 9881}
+{"id": "f3f7e651db36", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.962, "dist": 98.362, "test": 9893}
+{"id": "4a7d287520e3", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.918, "dist": 98.444, "test": 9900}
+{"id": "2c745cb36f7c", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.915, "dist": 98.444, "test": 9898}
+{"id": "ab8bd7c94bfe", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 1, "clean": 98.898, "dist": 98.408, "test": 9886}
+{"id": "01da82f09e69", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 90, 80], "seed": 1, "clean": 98.945, "dist": 98.368, "test": 9888}
+{"id": "ef23e9527193", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 90, 80], "seed": 1, "clean": 98.885, "dist": 98.299, "test": 9894}
+{"id": "18c2c0c53ae7", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 90, 80], "seed": 1, "clean": 98.875, "dist": 98.264, "test": 9886}
+{"id": "acfc85849f28", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 1, "clean": 98.842, "dist": 98.234, "test": 9881}
+{"id": "5328b433a790", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 1, "clean": 98.842, "dist": 98.209, "test": 9880}
+{"id": "fd38097a6dba", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 1, "clean": 98.792, "dist": 98.195, "test": 9878}
+{"id": "3bf53bb3a574", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 51, "clean": 98.907, "dist": 98.258, "test": 9882}
+{"id": "8a3111ee91c1", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 51, "clean": 98.835, "dist": 98.265, "test": 9888}
+{"id": "65b683cf01d0", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 51, "clean": 98.833, "dist": 98.212, "test": 9870}
+{"id": "3e18a4f3c7e4", "fe": "OLD", "bytes": 377, "nf": 5, "lens": [100, 60, 60, 60], "seed": 52, "clean": 98.903, "dist": 98.327, "test": 9875}
+{"id": "e01e4f1809cd", "fe": "OLD", "bytes": 377, "nf": 5, "lens": [100, 60, 60, 60], "seed": 52, "clean": 98.895, "dist": 98.304, "test": 9875}
+{"id": "9743ccbee236", "fe": "OLD", "bytes": 377, "nf": 5, "lens": [100, 60, 60, 60], "seed": 52, "clean": 98.893, "dist": 98.257, "test": 9884}
+{"id": "554fa51fbea4", "fe": "OLD", "bytes": 360, "nf": 6, "lens": [144, 80, 40], "seed": 53, "clean": 98.918, "dist": 98.327, "test": 9869}
+{"id": "9ee2a5dd4c1f", "fe": "OLD", "bytes": 360, "nf": 6, "lens": [144, 80, 40], "seed": 53, "clean": 98.87, "dist": 98.275, "test": 9875}
+{"id": "7b13372befeb", "fe": "OLD", "bytes": 360, "nf": 6, "lens": [144, 80, 40], "seed": 53, "clean": 98.82, "dist": 98.269, "test": 9871}
+{"id": "4b11811556d6", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 54, "clean": 98.842, "dist": 98.285, "test": 9891}
+{"id": "2cf4e9651fc1", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 54, "clean": 98.812, "dist": 98.27, "test": 9885}
+{"id": "b7a5672bc4df", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 54, "clean": 98.822, "dist": 98.239, "test": 9896}
+{"id": "c4a51614b111", "fe": "OLD", "bytes": 356, "nf": 6, "lens": [120, 80, 60], "seed": 55, "clean": 98.832, "dist": 98.271, "test": 9872}
+{"id": "a140648ee7b7", "fe": "OLD", "bytes": 356, "nf": 6, "lens": [120, 80, 60], "seed": 55, "clean": 98.772, "dist": 98.215, "test": 9891}
+{"id": "70c5c7859d34", "fe": "OLD", "bytes": 356, "nf": 6, "lens": [120, 80, 60], "seed": 55, "clean": 98.763, "dist": 98.174, "test": 9876}
+{"id": "54261566a346", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 10, "clean": 99.08, "dist": 98.52, "test": 9886}
+{"id": "e838087c4b43", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 10, "clean": 99.055, "dist": 98.504, "test": 9910}
+{"id": "dbeda7521879", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 10, "clean": 99.038, "dist": 98.492, "test": 9890}
+{"id": "50c77f6a5862", "fe": "OLD", "bytes": 376, "nf": 5, "lens": [100, 100, 80], "seed": 10, "clean": 99.025, "dist": 98.411, "test": 9890}
+{"id": "3472f96aefe9", "fe": "OLD", "bytes": 376, "nf": 5, "lens": [100, 100, 80], "seed": 10, "clean": 98.97, "dist": 98.407, "test": 9883}
+{"id": "f581d35e4e51", "fe": "OLD", "bytes": 376, "nf": 5, "lens": [100, 100, 80], "seed": 10, "clean": 98.975, "dist": 98.392, "test": 9876}
+{"id": "4bb18f54fe4c", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 10, "clean": 99.015, "dist": 98.4, "test": 9888}
+{"id": "4cb1d3e34775", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 10, "clean": 98.952, "dist": 98.308, "test": 9877}
+{"id": "21ad4a9658d1", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 10, "clean": 98.883, "dist": 98.356, "test": 9871}
+{"id": "866366e84e7f", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 100, 60], "seed": 10, "clean": 98.945, "dist": 98.318, "test": 9888}
+{"id": "bcda629b2fa5", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 100, 60], "seed": 10, "clean": 98.92, "dist": 98.341, "test": 9894}
+{"id": "5a274caa4025", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 100, 60], "seed": 10, "clean": 98.893, "dist": 98.3, "test": 9890}
+{"id": "2ddd0c5b785b", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 11, "clean": 99.045, "dist": 98.504, "test": 9893}
+{"id": "0acc394f77d7", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 11, "clean": 99.052, "dist": 98.477, "test": 9889}
+{"id": "7aa7c3e269ff", "fe": "OLD", "bytes": 396, "nf": 5, "lens": [100, 100, 100], "seed": 11, "clean": 99.013, "dist": 98.505, "test": 9884}
+{"id": "ff01f99a4614", "fe": "OLD", "bytes": 376, "nf": 5, "lens": [100, 100, 80], "seed": 11, "clean": 99.042, "dist": 98.421, "test": 9905}
+{"id": "e953c428b278", "fe": "OLD", "bytes": 376, "nf": 5, "lens": [100, 100, 80], "seed": 11, "clean": 99.017, "dist": 98.39, "test": 9904}
+{"id": "28e7ff891f27", "fe": "OLD", "bytes": 376, "nf": 5, "lens": [100, 100, 80], "seed": 11, "clean": 98.995, "dist": 98.393, "test": 9886}
+{"id": "73f7a336e5dd", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 11, "clean": 98.915, "dist": 98.338, "test": 9890}
+{"id": "a0da0d3bb21f", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 11, "clean": 98.947, "dist": 98.303, "test": 9887}
+{"id": "382d61761df5", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 11, "clean": 98.923, "dist": 98.284, "test": 9892}
+{"id": "c9d9c284136b", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 100, 60], "seed": 11, "clean": 98.957, "dist": 98.352, "test": 9879}
+{"id": "9b33211e2ef0", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 100, 60], "seed": 11, "clean": 98.945, "dist": 98.314, "test": 9879}
+{"id": "01270cbba0e3", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 100, 60], "seed": 11, "clean": 98.913, "dist": 98.306, "test": 9894}
+{"id": "027fe52f1bd7", "fe": "OLD", "bytes": 383, "nf": 6, "lens": [144, 144], "seed": 20, "clean": 98.978, "dist": 98.403, "test": 9888}
+{"id": "00ded4cbf81c", "fe": "OLD", "bytes": 383, "nf": 6, "lens": [144, 144], "seed": 20, "clean": 98.962, "dist": 98.411, "test": 9889}
+{"id": "196b12de4443", "fe": "OLD", "bytes": 383, "nf": 6, "lens": [144, 144], "seed": 20, "clean": 98.943, "dist": 98.397, "test": 9878}
+{"id": "d64e04640b1e", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 20, "clean": 98.958, "dist": 98.377, "test": 9888}
+{"id": "6202816ddaa8", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 20, "clean": 98.903, "dist": 98.294, "test": 9876}
+{"id": "26a0d5486609", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 20, "clean": 98.86, "dist": 98.326, "test": 9872}
+{"id": "dabedbf3e267", "fe": "OLD", "bytes": 380, "nf": 6, "lens": [144, 80, 60], "seed": 20, "clean": 99.052, "dist": 98.443, "test": 9894}
+{"id": "04bdade24d0b", "fe": "OLD", "bytes": 380, "nf": 6, "lens": [144, 80, 60], "seed": 20, "clean": 99.003, "dist": 98.45, "test": 9876}
+{"id": "b8733cb6ed8b", "fe": "OLD", "bytes": 380, "nf": 6, "lens": [144, 80, 60], "seed": 20, "clean": 99.01, "dist": 98.407, "test": 9886}
+{"id": "ed5fb9ae3013", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 20, "clean": 98.847, "dist": 98.292, "test": 9877}
+{"id": "0b4f57b4d51e", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 20, "clean": 98.855, "dist": 98.278, "test": 9870}
+{"id": "25d5ceb94499", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 20, "clean": 98.83, "dist": 98.168, "test": 9880}
+{"id": "b69f56b205e8", "fe": "OLD", "bytes": 383, "nf": 6, "lens": [144, 144], "seed": 21, "clean": 99.018, "dist": 98.426, "test": 9889}
+{"id": "4d544ebb4abf", "fe": "OLD", "bytes": 383, "nf": 6, "lens": [144, 144], "seed": 21, "clean": 98.99, "dist": 98.393, "test": 9884}
+{"id": "b5c308a5ea9e", "fe": "OLD", "bytes": 383, "nf": 6, "lens": [144, 144], "seed": 21, "clean": 98.955, "dist": 98.42, "test": 9895}
+{"id": "bcdcad3c9e9a", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 21, "clean": 98.923, "dist": 98.361, "test": 9881}
+{"id": "db2d29284aed", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 21, "clean": 98.912, "dist": 98.346, "test": 9896}
+{"id": "abd639cd5ceb", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 21, "clean": 98.887, "dist": 98.332, "test": 9884}
+{"id": "163b7e51a045", "fe": "OLD", "bytes": 380, "nf": 6, "lens": [144, 80, 60], "seed": 21, "clean": 99.04, "dist": 98.445, "test": 9895}
+{"id": "389a5f54238d", "fe": "OLD", "bytes": 380, "nf": 6, "lens": [144, 80, 60], "seed": 21, "clean": 98.983, "dist": 98.444, "test": 9879}
+{"id": "f1a6dc236e28", "fe": "OLD", "bytes": 380, "nf": 6, "lens": [144, 80, 60], "seed": 21, "clean": 98.98, "dist": 98.441, "test": 9875}
+{"id": "eef74159e5b5", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 21, "clean": 98.818, "dist": 98.252, "test": 9883}
+{"id": "f2ab15005e39", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 21, "clean": 98.863, "dist": 98.155, "test": 9878}
+{"id": "f4dc558fe1ab", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 21, "clean": 98.778, "dist": 98.209, "test": 9884}
+{"id": "bd6a20ce45fa", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 61, "clean": 98.92, "dist": 98.26, "test": 9882}
+{"id": "847d9ebfb918", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 61, "clean": 98.87, "dist": 98.246, "test": 9857}
+{"id": "8f5c68f6fd0e", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 61, "clean": 98.8, "dist": 98.243, "test": 9861}
+{"id": "f804bc4ac615", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 61, "clean": 98.812, "dist": 98.196, "test": 9877}
+{"id": "2135724741e1", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 61, "clean": 98.875, "dist": 98.363, "test": 9895}
+{"id": "6afdd604760f", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 61, "clean": 98.885, "dist": 98.256, "test": 9877}
+{"id": "7220f6e30d34", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 61, "clean": 98.85, "dist": 98.287, "test": 9869}
+{"id": "866f2801298f", "fe": "OLD", "bytes": 361, "nf": 5, "lens": [100, 90, 75], "seed": 61, "clean": 98.95, "dist": 98.354, "test": 9873}
+{"id": "69d203a78dc3", "fe": "OLD", "bytes": 361, "nf": 5, "lens": [100, 90, 75], "seed": 61, "clean": 98.917, "dist": 98.376, "test": 9886}
+{"id": "9700bba26735", "fe": "OLD", "bytes": 361, "nf": 5, "lens": [100, 90, 75], "seed": 61, "clean": 98.913, "dist": 98.35, "test": 9880}
+{"id": "5f56f493de10", "fe": "OLD", "bytes": 361, "nf": 5, "lens": [100, 90, 75], "seed": 61, "clean": 98.818, "dist": 98.319, "test": 9880}
+{"id": "a61c651eb200", "fe": "OLD", "bytes": 361, "nf": 5, "lens": [100, 90, 75], "seed": 61, "clean": 98.85, "dist": 98.216, "test": 9889}
+{"id": "0e4db004e06c", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 91, "clean": 98.968, "dist": 98.339, "test": 9877}
+{"id": "489b4adba1ba", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 91, "clean": 98.932, "dist": 98.366, "test": 9884}
+{"id": "83400cf1db86", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 91, "clean": 98.92, "dist": 98.338, "test": 9879}
+{"id": "ea96b28baa71", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 91, "clean": 98.897, "dist": 98.324, "test": 9877}
+{"id": "420576fa974e", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 91, "clean": 98.875, "dist": 98.341, "test": 9878}
+{"id": "bf9fec2b72ab", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 91, "clean": 98.885, "dist": 98.27, "test": 9872}
+{"id": "a3f8de4631fd", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 91, "clean": 98.87, "dist": 98.296, "test": 9878}
+{"id": "0a0377dbd700", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 91, "clean": 98.872, "dist": 98.277, "test": 9882}
+{"id": "1d7d255d9694", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 91, "clean": 98.86, "dist": 98.245, "test": 9872}
+{"id": "574326f5cf98", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 91, "clean": 98.845, "dist": 98.265, "test": 9887}
+{"id": "868b8e6fd002", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 91, "clean": 98.843, "dist": 98.258, "test": 9879}
+{"id": "28c298ed329e", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 91, "clean": 98.857, "dist": 98.358, "test": 9881}
+{"id": "1e5cb7f45e44", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 91, "clean": 98.848, "dist": 98.283, "test": 9879}
+{"id": "9ab8665d4c28", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 92, "clean": 98.923, "dist": 98.347, "test": 9875}
+{"id": "e26dfa52644f", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 92, "clean": 98.908, "dist": 98.312, "test": 9896}
+{"id": "58d513a2ebc5", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 92, "clean": 98.878, "dist": 98.23, "test": 9874}
+{"id": "a3c70be96d13", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 92, "clean": 98.85, "dist": 98.284, "test": 9872}
+{"id": "3271f42f8e74", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 92, "clean": 98.842, "dist": 98.268, "test": 9879}
+{"id": "5b408414cf79", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 92, "clean": 98.853, "dist": 98.222, "test": 9873}
+{"id": "9973e3851ab1", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 92, "clean": 98.892, "dist": 98.303, "test": 9887}
+{"id": "f2d2cfd8c28e", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 92, "clean": 98.852, "dist": 98.31, "test": 9887}
+{"id": "64916a9a6b37", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 92, "clean": 98.897, "dist": 98.35, "test": 9868}
+{"id": "5755eebaf4ed", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 92, "clean": 98.887, "dist": 98.233, "test": 9871}
+{"id": "efbac26214a9", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 92, "clean": 98.843, "dist": 98.237, "test": 9872}
+{"id": "b8e5a665874d", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 92, "clean": 98.858, "dist": 98.192, "test": 9882}
+{"id": "a06b08f2cd31", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 93, "clean": 98.892, "dist": 98.303, "test": 9883}
+{"id": "48072e3ccfb2", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 93, "clean": 98.892, "dist": 98.282, "test": 9892}
+{"id": "add37157f29e", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 93, "clean": 98.888, "dist": 98.271, "test": 9862}
+{"id": "ee0f2dbec375", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 93, "clean": 98.865, "dist": 98.245, "test": 9885}
+{"id": "14dfd392e206", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 93, "clean": 98.84, "dist": 98.26, "test": 9866}
+{"id": "9fb6c7138adf", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 93, "clean": 98.852, "dist": 98.234, "test": 9872}
+{"id": "c793162ce3bc", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 70, "clean": 98.965, "dist": 98.322, "test": 9880}
+{"id": "6031f0db5a3b", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 70, "clean": 98.895, "dist": 98.356, "test": 9875}
+{"id": "760ad39d5f64", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 70, "clean": 98.882, "dist": 98.349, "test": 9893}
+{"id": "320630f0e3d9", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 70, "clean": 98.888, "dist": 98.324, "test": 9890}
+{"id": "f99e31f8f204", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 70, "clean": 98.903, "dist": 98.309, "test": 9889}
+{"id": "1f5c583bfe06", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 70, "clean": 98.875, "dist": 98.292, "test": 9899}
+{"id": "39bbdb7bc7cd", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 70, "clean": 98.97, "dist": 98.324, "test": 9899}
+{"id": "c83e4b601a69", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 70, "clean": 98.852, "dist": 98.182, "test": 9856}
+{"id": "db5139c7d331", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 70, "clean": 98.798, "dist": 98.231, "test": 9880}
+{"id": "d900263f5891", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 70, "clean": 98.8, "dist": 98.203, "test": 9869}
+{"id": "78a7ad5616ac", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 70, "clean": 98.782, "dist": 98.212, "test": 9881}
+{"id": "2c5ff57b15c1", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 70, "clean": 98.803, "dist": 98.178, "test": 9883}
+{"id": "288569105850", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 70, "clean": 98.815, "dist": 98.247, "test": 9878}
+{"id": "94c5fc51090a", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 70, "clean": 98.758, "dist": 98.191, "test": 9860}
+{"id": "ca629962b380", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 70, "clean": 98.768, "dist": 98.15, "test": 9884}
+{"id": "391175046277", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 70, "clean": 98.723, "dist": 98.188, "test": 9877}
+{"id": "b3ea505386e6", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 70, "clean": 98.737, "dist": 98.175, "test": 9869}
+{"id": "840105a811d9", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 70, "clean": 98.807, "dist": 98.097, "test": 9870}
+{"id": "31500746a3a6", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 70, "clean": 98.92, "dist": 98.289, "test": 9894}
+{"id": "45786a289cbd", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 70, "clean": 98.897, "dist": 98.312, "test": 9884}
+{"id": "68b82a99df9c", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 70, "clean": 98.853, "dist": 98.329, "test": 9874}
+{"id": "ddf3eb9a6f97", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 70, "clean": 98.865, "dist": 98.287, "test": 9875}
+{"id": "ec8265b62ac4", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 70, "clean": 98.817, "dist": 98.278, "test": 9879}
+{"id": "bce4e965d25c", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 70, "clean": 98.833, "dist": 98.233, "test": 9872}
+{"id": "ff828c5f78c5", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 71, "clean": 98.948, "dist": 98.356, "test": 9887}
+{"id": "d1844a14ba1b", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 71, "clean": 98.913, "dist": 98.378, "test": 9902}
+{"id": "e6089fe7765e", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 71, "clean": 98.93, "dist": 98.293, "test": 9877}
+{"id": "4e08e3b14d3b", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 71, "clean": 98.892, "dist": 98.224, "test": 9856}
+{"id": "4476d9e37098", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 71, "clean": 98.827, "dist": 98.282, "test": 9875}
+{"id": "3b0ae9dd1aa2", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 71, "clean": 98.852, "dist": 98.253, "test": 9871}
+{"id": "73bc21fb5d75", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 71, "clean": 98.798, "dist": 98.263, "test": 9868}
+{"id": "bd0ba5fa2c4f", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 71, "clean": 98.848, "dist": 98.142, "test": 9886}
+{"id": "f61e43ba94ca", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 71, "clean": 98.813, "dist": 98.155, "test": 9868}
+{"id": "08f2f8b6eeab", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 71, "clean": 98.803, "dist": 98.154, "test": 9865}
+{"id": "69fa5972f3fd", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 71, "clean": 98.773, "dist": 98.182, "test": 9873}
+{"id": "6ee3c739b193", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 71, "clean": 98.737, "dist": 98.217, "test": 9876}
+{"id": "06bb9f270d95", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 71, "clean": 98.818, "dist": 98.295, "test": 9873}
+{"id": "22a8dcf1f46b", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 71, "clean": 98.838, "dist": 98.207, "test": 9882}
+{"id": "c748d9c94efd", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 71, "clean": 98.83, "dist": 98.203, "test": 9875}
+{"id": "e69a93d2774d", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 71, "clean": 98.772, "dist": 98.174, "test": 9880}
+{"id": "4e849144b242", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 71, "clean": 98.752, "dist": 98.183, "test": 9868}
+{"id": "b3fb2827311f", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 71, "clean": 98.757, "dist": 98.147, "test": 9866}
+{"id": "9f2de9bca95a", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 71, "clean": 98.92, "dist": 98.374, "test": 9885}
+{"id": "d0489c30f842", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 71, "clean": 98.923, "dist": 98.333, "test": 9877}
+{"id": "f3dd8be61901", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 71, "clean": 98.877, "dist": 98.304, "test": 9884}
+{"id": "eb903d3c3929", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 71, "clean": 98.895, "dist": 98.28, "test": 9876}
+{"id": "91c9a4168363", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 71, "clean": 98.86, "dist": 98.284, "test": 9876}
+{"id": "044f5c9f899a", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 71, "clean": 98.85, "dist": 98.282, "test": 9870}
+{"id": "281a6f66b0c3", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 72, "clean": 98.97, "dist": 98.432, "test": 9872}
+{"id": "c27c8a9704fa", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 72, "clean": 98.932, "dist": 98.359, "test": 9888}
+{"id": "0373332c224e", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 72, "clean": 98.94, "dist": 98.347, "test": 9887}
+{"id": "c041fc244e92", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 72, "clean": 98.9, "dist": 98.309, "test": 9883}
+{"id": "f13f4e250629", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 72, "clean": 98.902, "dist": 98.299, "test": 9871}
+{"id": "884f4e8102f8", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 72, "clean": 98.883, "dist": 98.304, "test": 9895}
+{"id": "c1273588095e", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 72, "clean": 98.818, "dist": 98.239, "test": 9885}
+{"id": "74d1d65cf52f", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 72, "clean": 98.778, "dist": 98.159, "test": 9878}
+{"id": "60166af8f276", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 72, "clean": 98.772, "dist": 98.158, "test": 9878}
+{"id": "1dc29bf2b292", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 72, "clean": 98.757, "dist": 98.166, "test": 9866}
+{"id": "576db82cd83a", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 72, "clean": 98.735, "dist": 98.17, "test": 9865}
+{"id": "63f28122d839", "fe": "OLD", "bytes": 339, "nf": 6, "lens": [144, 100], "seed": 72, "clean": 98.755, "dist": 98.138, "test": 9877}
+{"id": "60a4d5b2c9fc", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 72, "clean": 98.86, "dist": 98.205, "test": 9877}
+{"id": "328b2881588b", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 72, "clean": 98.748, "dist": 98.161, "test": 9870}
+{"id": "63f3ec3f2f85", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 72, "clean": 98.74, "dist": 98.133, "test": 9875}
+{"id": "16bdc71e7d62", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 72, "clean": 98.745, "dist": 98.125, "test": 9858}
+{"id": "bbc80872a4f3", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 72, "clean": 98.75, "dist": 98.117, "test": 9867}
+{"id": "64be66d8c948", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 72, "clean": 98.733, "dist": 98.11, "test": 9866}
+{"id": "0757dab52558", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 72, "clean": 98.917, "dist": 98.361, "test": 9869}
+{"id": "b1bba985b727", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 72, "clean": 98.872, "dist": 98.338, "test": 9888}
+{"id": "1102fcc5f8a9", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 72, "clean": 98.892, "dist": 98.292, "test": 9859}
+{"id": "b4b41fc88cb1", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 72, "clean": 98.9, "dist": 98.246, "test": 9879}
+{"id": "28518295df03", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 72, "clean": 98.863, "dist": 98.274, "test": 9857}
+{"id": "373487fac84d", "fe": "OLD", "bytes": 359, "nf": 6, "lens": [144, 120], "seed": 72, "clean": 98.855, "dist": 98.254, "test": 9867}
+{"id": "ee04f3bf221e", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 80, "clean": 98.923, "dist": 98.356, "test": 9872}
+{"id": "572896098c0d", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 80, "clean": 98.898, "dist": 98.292, "test": 9873}
+{"id": "d44c0a8aa4a8", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 80, "clean": 98.898, "dist": 98.237, "test": 9878}
+{"id": "eb6970430f51", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 80, "clean": 98.817, "dist": 98.303, "test": 9883}
+{"id": "09352a965d2d", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 80, "clean": 98.853, "dist": 98.264, "test": 9856}
+{"id": "0676b1d713f5", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 80, "clean": 98.873, "dist": 98.223, "test": 9889}
+{"id": "8a783210f56f", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 100, 70], "seed": 80, "clean": 98.948, "dist": 98.414, "test": 9867}
+{"id": "562e6d55a50d", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 100, 70], "seed": 80, "clean": 98.948, "dist": 98.377, "test": 9879}
+{"id": "9027e257b56d", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 100, 70], "seed": 80, "clean": 98.938, "dist": 98.369, "test": 9880}
+{"id": "060eaf05a0c3", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 100, 70], "seed": 80, "clean": 98.923, "dist": 98.383, "test": 9883}
+{"id": "728bd1dd1be5", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 100, 70], "seed": 80, "clean": 98.927, "dist": 98.374, "test": 9884}
+{"id": "a0d1ff783d89", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 100, 70], "seed": 80, "clean": 98.903, "dist": 98.37, "test": 9878}
+{"id": "d1e8ee84a0ba", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 80, "clean": 98.947, "dist": 98.368, "test": 9883}
+{"id": "a26c3160f997", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 80, "clean": 98.857, "dist": 98.311, "test": 9886}
+{"id": "7adc5ffe219e", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 80, "clean": 98.883, "dist": 98.224, "test": 9867}
+{"id": "519049549251", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 80, "clean": 98.877, "dist": 98.226, "test": 9880}
+{"id": "64a1bfc2dc03", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 80, "clean": 98.828, "dist": 98.271, "test": 9894}
+{"id": "7e6d489849d9", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 80, "clean": 98.812, "dist": 98.256, "test": 9872}
+{"id": "1114f7724933", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 90, 80], "seed": 80, "clean": 98.985, "dist": 98.409, "test": 9887}
+{"id": "ad1e5ce19a8e", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 90, 80], "seed": 80, "clean": 98.965, "dist": 98.417, "test": 9904}
+{"id": "aee8c852c306", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 90, 80], "seed": 80, "clean": 98.947, "dist": 98.381, "test": 9877}
+{"id": "277a77594041", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 90, 80], "seed": 80, "clean": 98.935, "dist": 98.34, "test": 9901}
+{"id": "6f78b74e77dd", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 90, 80], "seed": 80, "clean": 98.873, "dist": 98.37, "test": 9902}
+{"id": "476a2f2822ae", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 90, 80], "seed": 80, "clean": 98.895, "dist": 98.346, "test": 9885}
+{"id": "4ce5b7b3dc8d", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 81, "clean": 98.893, "dist": 98.311, "test": 9868}
+{"id": "fec9f388912a", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 81, "clean": 98.84, "dist": 98.283, "test": 9890}
+{"id": "d113df6943f2", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 81, "clean": 98.837, "dist": 98.217, "test": 9875}
+{"id": "68ce08eef6a0", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 81, "clean": 98.812, "dist": 98.235, "test": 9893}
+{"id": "0dd6a910f85c", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 81, "clean": 98.792, "dist": 98.251, "test": 9871}
+{"id": "d58e0e4f8f11", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 81, "clean": 98.803, "dist": 98.218, "test": 9864}
+{"id": "fbfdda2d154e", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 100, 70], "seed": 81, "clean": 98.933, "dist": 98.388, "test": 9900}
+{"id": "87607490fcb9", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 100, 70], "seed": 81, "clean": 98.963, "dist": 98.349, "test": 9879}
+{"id": "9769bcf817a0", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 100, 70], "seed": 81, "clean": 98.96, "dist": 98.338, "test": 9893}
+{"id": "c88735e7c86b", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 100, 70], "seed": 81, "clean": 98.958, "dist": 98.329, "test": 9881}
+{"id": "64679cfaa919", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 100, 70], "seed": 81, "clean": 98.895, "dist": 98.392, "test": 9884}
+{"id": "335ba949082d", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 100, 70], "seed": 81, "clean": 98.925, "dist": 98.318, "test": 9870}
+{"id": "5b08bb19b66d", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 81, "clean": 98.963, "dist": 98.408, "test": 9876}
+{"id": "9b59e3161671", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 81, "clean": 98.837, "dist": 98.248, "test": 9882}
+{"id": "d294815f5b18", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 81, "clean": 98.863, "dist": 98.199, "test": 9857}
+{"id": "eee0197dba4d", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 81, "clean": 98.828, "dist": 98.215, "test": 9875}
+{"id": "763ec9be954e", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 81, "clean": 98.775, "dist": 98.234, "test": 9869}
+{"id": "c363dd2af851", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 81, "clean": 98.773, "dist": 98.217, "test": 9870}
+{"id": "02617adfd276", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 90, 80], "seed": 81, "clean": 98.933, "dist": 98.372, "test": 9888}
+{"id": "8441adc786ed", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 90, 80], "seed": 81, "clean": 98.905, "dist": 98.396, "test": 9888}
+{"id": "4dc3d09c682b", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 90, 80], "seed": 81, "clean": 98.908, "dist": 98.374, "test": 9874}
+{"id": "c16b179f4cb2", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 90, 80], "seed": 81, "clean": 98.935, "dist": 98.346, "test": 9875}
+{"id": "44b53c05c699", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 90, 80], "seed": 81, "clean": 98.905, "dist": 98.368, "test": 9888}
+{"id": "7001b74add1e", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 90, 80], "seed": 81, "clean": 98.922, "dist": 98.332, "test": 9881}
+{"id": "a76e9131f400", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 82, "clean": 98.922, "dist": 98.286, "test": 9885}
+{"id": "b3ca16694f5d", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 82, "clean": 98.85, "dist": 98.298, "test": 9882}
+{"id": "0b45a751284a", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 82, "clean": 98.86, "dist": 98.288, "test": 9875}
+{"id": "524075c99090", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 82, "clean": 98.84, "dist": 98.259, "test": 9883}
+{"id": "b26fe23a8053", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 82, "clean": 98.847, "dist": 98.239, "test": 9892}
+{"id": "dbe8fba63086", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 82, "clean": 98.837, "dist": 98.248, "test": 9873}
+{"id": "89023ed23d19", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 100, 70], "seed": 82, "clean": 98.977, "dist": 98.467, "test": 9908}
+{"id": "4a8bae28ec23", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 100, 70], "seed": 82, "clean": 98.978, "dist": 98.434, "test": 9884}
+{"id": "59f7f1b7f034", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 100, 70], "seed": 82, "clean": 98.958, "dist": 98.395, "test": 9882}
+{"id": "89b6b9fa7629", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 100, 70], "seed": 82, "clean": 98.932, "dist": 98.387, "test": 9894}
+{"id": "aa86e6fab2b3", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 100, 70], "seed": 82, "clean": 98.945, "dist": 98.372, "test": 9903}
+{"id": "1a945eb0078e", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 100, 70], "seed": 82, "clean": 98.948, "dist": 98.365, "test": 9883}
+{"id": "478679d7539f", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 82, "clean": 98.893, "dist": 98.289, "test": 9872}
+{"id": "b079f1e4289c", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 82, "clean": 98.85, "dist": 98.326, "test": 9874}
+{"id": "bd95af9a7196", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 82, "clean": 98.858, "dist": 98.3, "test": 9878}
+{"id": "8547d0cb2704", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 82, "clean": 98.857, "dist": 98.287, "test": 9883}
+{"id": "082dee0352f7", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 82, "clean": 98.827, "dist": 98.295, "test": 9869}
+{"id": "280504121e4c", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 82, "clean": 98.837, "dist": 98.268, "test": 9875}
+{"id": "0972d0fcb73d", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 90, 80], "seed": 82, "clean": 98.972, "dist": 98.413, "test": 9880}
+{"id": "7a0ec3273b64", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 90, 80], "seed": 82, "clean": 98.932, "dist": 98.388, "test": 9878}
+{"id": "1a217e252e3c", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 90, 80], "seed": 82, "clean": 98.953, "dist": 98.356, "test": 9893}
+{"id": "26ca28a652c8", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 90, 80], "seed": 82, "clean": 98.928, "dist": 98.373, "test": 9884}
+{"id": "5b5efb28f8c9", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 90, 80], "seed": 82, "clean": 98.933, "dist": 98.366, "test": 9886}
+{"id": "de47c2445ce9", "fe": "OLD", "bytes": 366, "nf": 5, "lens": [100, 90, 80], "seed": 82, "clean": 98.908, "dist": 98.353, "test": 9886}
+{"id": "07e8666074fc", "fe": "OLD", "bytes": 346, "nf": 5, "lens": [100, 90, 60], "seed": 61, "clean": 98.785, "dist": 98.155, "test": 9857}
+{"id": "4d253e8d8e9c", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 61, "clean": 98.788, "dist": 98.178, "test": 9871}
+{"id": "9b103b60fcdc", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 61, "clean": 98.78, "dist": 98.115, "test": 9868}
+{"id": "b7a2c475ff4b", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 61, "clean": 98.803, "dist": 98.164, "test": 9878}
+{"id": "bd61fad54822", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 61, "clean": 98.758, "dist": 98.133, "test": 9855}
+{"id": "9705c3749618", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 61, "clean": 98.748, "dist": 98.127, "test": 9868}
+{"id": "a54e77030155", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 61, "clean": 98.725, "dist": 98.123, "test": 9868}
+{"id": "87a058636990", "fe": "OLD", "bytes": 336, "nf": 5, "lens": [100, 80, 60], "seed": 61, "clean": 98.712, "dist": 98.089, "test": 9860}
+{"id": "30e227381e6a", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 91, "clean": 98.82, "dist": 98.218, "test": 9879}
+{"id": "47900c9a47c7", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 91, "clean": 98.837, "dist": 98.154, "test": 9858}
+{"id": "4c5119c358d3", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 91, "clean": 98.813, "dist": 98.186, "test": 9874}
+{"id": "7bc28796a330", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 91, "clean": 98.793, "dist": 98.214, "test": 9867}
+{"id": "60513260b844", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 91, "clean": 98.822, "dist": 98.157, "test": 9869}
+{"id": "4d5f8bdfb9fe", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 91, "clean": 98.798, "dist": 98.274, "test": 9878}
+{"id": "c48eadfcd8e7", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 91, "clean": 98.807, "dist": 98.241, "test": 9870}
+{"id": "2a4e37edd5f4", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 91, "clean": 98.788, "dist": 98.225, "test": 9871}
+{"id": "dd7da1c0c414", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 91, "clean": 98.79, "dist": 98.171, "test": 9882}
+{"id": "155efeb26779", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 91, "clean": 98.792, "dist": 98.167, "test": 9868}
+{"id": "0babc2952e2c", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 91, "clean": 98.78, "dist": 98.154, "test": 9876}
+{"id": "ef6086e37af1", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 92, "clean": 98.83, "dist": 98.248, "test": 9881}
+{"id": "5796983c9662", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 92, "clean": 98.827, "dist": 98.192, "test": 9881}
+{"id": "22900398df99", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 92, "clean": 98.833, "dist": 98.244, "test": 9867}
+{"id": "8099de10e143", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 92, "clean": 98.822, "dist": 98.161, "test": 9867}
+{"id": "93e5a59f6c9d", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 92, "clean": 98.805, "dist": 98.159, "test": 9862}
+{"id": "536518a2144e", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 92, "clean": 98.765, "dist": 98.185, "test": 9892}
+{"id": "75697e1deb42", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 92, "clean": 98.752, "dist": 98.202, "test": 9861}
+{"id": "c3f4c8e95fa8", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 92, "clean": 98.755, "dist": 98.181, "test": 9878}
+{"id": "e489708ddaf5", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 92, "clean": 98.808, "dist": 98.253, "test": 9888}
+{"id": "84557e8b1810", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 92, "clean": 98.807, "dist": 98.225, "test": 9876}
+{"id": "0d01ccc6ddc5", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 92, "clean": 98.793, "dist": 98.242, "test": 9880}
+{"id": "2b69d8ca6f35", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 92, "clean": 98.805, "dist": 98.218, "test": 9865}
+{"id": "980e95e56819", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 93, "clean": 98.83, "dist": 98.246, "test": 9880}
+{"id": "f69a76ae8afa", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 93, "clean": 98.825, "dist": 98.247, "test": 9879}
+{"id": "48dfb916da9b", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 93, "clean": 98.86, "dist": 98.324, "test": 9873}
+{"id": "f645f5fd0b24", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 93, "clean": 98.882, "dist": 98.267, "test": 9876}
+{"id": "77ab6a2a7687", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 93, "clean": 98.868, "dist": 98.257, "test": 9877}
+{"id": "7839761bfba9", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 93, "clean": 98.875, "dist": 98.219, "test": 9901}
+{"id": "1670610571d3", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 93, "clean": 98.87, "dist": 98.164, "test": 9864}
+{"id": "dfcf6760f44e", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 93, "clean": 98.825, "dist": 98.221, "test": 9877}
+{"id": "a4850020589c", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 93, "clean": 98.798, "dist": 98.251, "test": 9874}
+{"id": "5896aed604cd", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 93, "clean": 98.838, "dist": 98.165, "test": 9886}
+{"id": "0e6fd0390005", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 93, "clean": 98.895, "dist": 98.285, "test": 9878}
+{"id": "6d92c787a29c", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 93, "clean": 98.843, "dist": 98.309, "test": 9887}
+{"id": "8d573f5ffcaf", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 93, "clean": 98.848, "dist": 98.27, "test": 9868}
+{"id": "1206722c9b68", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 93, "clean": 98.837, "dist": 98.267, "test": 9867}
+{"id": "6a7c546f2237", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 93, "clean": 98.81, "dist": 98.284, "test": 9882}
+{"id": "f54e5c7fc367", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 93, "clean": 98.825, "dist": 98.237, "test": 9873}
+{"id": "b9d14a9477d1", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 93, "clean": 98.848, "dist": 98.189, "test": 9877}
+{"id": "35014218d29a", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 93, "clean": 98.807, "dist": 98.259, "test": 9883}
+{"id": "ca93a83bccbe", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 94, "clean": 98.917, "dist": 98.335, "test": 9898}
+{"id": "bd00720ea167", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 94, "clean": 98.888, "dist": 98.332, "test": 9886}
+{"id": "2ade10212d27", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 94, "clean": 98.882, "dist": 98.314, "test": 9894}
+{"id": "688c8ba6af78", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 94, "clean": 98.897, "dist": 98.252, "test": 9881}
+{"id": "1df65a918e59", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 94, "clean": 98.873, "dist": 98.226, "test": 9872}
+{"id": "bed483e961bc", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 94, "clean": 98.835, "dist": 98.259, "test": 9867}
+{"id": "f7978cab4c7a", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 94, "clean": 98.837, "dist": 98.256, "test": 9875}
+{"id": "03b7172dad34", "fe": "OLD", "bytes": 356, "nf": 5, "lens": [100, 90, 70], "seed": 94, "clean": 98.852, "dist": 98.222, "test": 9866}
+{"id": "2a5568c6eb73", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 94, "clean": 98.933, "dist": 98.315, "test": 9887}
+{"id": "414423ff5e3a", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 94, "clean": 98.793, "dist": 98.26, "test": 9871}
+{"id": "56da5ace86a5", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 94, "clean": 98.798, "dist": 98.219, "test": 9876}
+{"id": "0255a57b0e87", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 94, "clean": 98.77, "dist": 98.201, "test": 9882}
+{"id": "c75afec7a979", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 94, "clean": 98.752, "dist": 98.206, "test": 9882}
+{"id": "e5744da747b3", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 94, "clean": 98.768, "dist": 98.138, "test": 9886}
+{"id": "f3775eacdd98", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 94, "clean": 98.765, "dist": 98.141, "test": 9870}
+{"id": "7c5009c61feb", "fe": "OLD", "bytes": 349, "nf": 6, "lens": [144, 110], "seed": 94, "clean": 98.728, "dist": 98.152, "test": 9876}
+{"id": "56a557868285", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 94, "clean": 98.865, "dist": 98.236, "test": 9876}
+{"id": "b736107cc410", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 94, "clean": 98.843, "dist": 98.276, "test": 9863}
+{"id": "a11c718c1e4b", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 94, "clean": 98.842, "dist": 98.226, "test": 9870}
+{"id": "4436abdb21e0", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 94, "clean": 98.833, "dist": 98.18, "test": 9886}
+{"id": "b74507a50cfa", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 94, "clean": 98.803, "dist": 98.237, "test": 9878}
+{"id": "83ade418a514", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 94, "clean": 98.82, "dist": 98.157, "test": 9864}
+{"id": "0bb98fc45847", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 94, "clean": 98.792, "dist": 98.207, "test": 9864}
+{"id": "5e1c17f9e738", "fe": "OLD", "bytes": 351, "nf": 5, "lens": [100, 90, 65], "seed": 94, "clean": 98.79, "dist": 98.188, "test": 9866}

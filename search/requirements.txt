@@ -1,0 +1,5 @@
+# only for the search scripts; mlx needs a Mac with Apple silicon
+numpy==2.0.2
+scipy==1.18.1
+sympy==1.14.0
+mlx==0.33.0

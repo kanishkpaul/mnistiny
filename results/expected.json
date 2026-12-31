@@ -1,0 +1,140 @@
+{
+ "programs/symbolic/full/inkfit.py": {
+  "test": 9880
+ },
+ "programs/symbolic/full/S1.py": {
+  "test": 9845
+ },
+ "programs/symbolic/full/H1.py": {
+  "test": 9713
+ },
+ "programs/symbolic/full/H2.py": {
+  "test": 9542
+ },
+ "programs/symbolic/full/inkfit.c": {
+  "test": 9880
+ },
+ "programs/symbolic/full/H1.c:S1": {
+  "test": 9845
+ },
+ "programs/symbolic/full/H1.c": {
+  "test": 9713
+ },
+ "programs/symbolic/full/H2.c": {
+  "test": 9542
+ },
+ "programs/symbolic/python/inkfit.py": {
+  "test": 9880
+ },
+ "programs/symbolic/python/S1.py": {
+  "test": 9748
+ },
+ "programs/symbolic/python/H1.py": {
+  "test": 9670
+ },
+ "programs/symbolic/python/H2.py": {
+  "test": 9537
+ },
+ "programs/symbolic/c/inkfit.c": {
+  "test": 9853
+ },
+ "programs/symbolic/c/S1.c": {
+  "test": 9832
+ },
+ "programs/symbolic/c/H1.c": {
+  "test": 9700
+ },
+ "programs/symbolic/c/H2.c": {
+  "test": 9535
+ },
+ "programs/symbolic/rust/inkfit.rs": {
+  "test": 9870
+ },
+ "programs/symbolic/rust/s1.rs": {
+  "test": 9758
+ },
+ "programs/symbolic/rust/h1.rs": {
+  "test": 9686
+ },
+ "programs/symbolic/rust/h2.rs": {
+  "test": 9594
+ },
+ "programs/symbolic/apl/inkfit609.sbcs": {
+  "test": 9897
+ },
+ "programs/symbolic/apl/inkfit410.sbcs": {
+  "test": 9803
+ },
+ "programs/symbolic/apl/inkfit320.sbcs": {
+  "test": 9754
+ },
+ "programs/symbolic/apl/inkfit310.sbcs": {
+  "test": 9625
+ },
+ "programs/jelly/mnist77.jelly": {
+  "test": 9506
+ },
+ "programs/jelly/mnist76.jelly": {
+  "test": 9521
+ },
+ "programs/jelly/mnist76-first.jelly": {
+  "test": 9514
+ },
+ "programs/jelly/mnist78.jelly": {
+  "test": 9515
+ },
+ "programs/lambda-m/lambda48.lm": {
+  "test": 9684
+ },
+ "programs/lambda-m/lambda48-trainpick.lm": {
+  "test": 9645
+ },
+ "programs/lambda-m/lambda48-first.lm": {
+  "test": 9676
+ },
+ "programs/scribble/digits15.scr": {
+  "test": 9559
+ },
+ "programs/ninety-nine/mnist349.jelly": {
+  "test": 9901
+ },
+ "programs/ninety-nine/mnist376.jelly": {
+  "test": 9905
+ },
+ "programs/ninety-nine/mnist545.jelly": {
+  "test": 9920
+ },
+ "programs/ninety-nine/mnist618.py.gz": {
+  "test": 9902
+ },
+ "programs/python/mnist142.py": {
+  "test": 9510
+ },
+ "programs/python/mnist141.py": {
+  "test": 9487
+ },
+ "programs/tweet-rules/mnist146.py": {
+  "test": 9464
+ },
+ "programs/probability/median85.jelly": {
+  "test": 9514
+ },
+ "programs/probability/halving91.jelly": {
+  "test": 9515
+ },
+ "programs/zero-byte/interp290.c": {
+  "test": 9524
+ },
+ "programs/zero-byte/interp293.c": {
+  "test": 9507
+ },
+ "programs/zero-byte/interp293-for-1-byte.c": {
+  "test": 9500
+ },
+ "programs/zero-byte/interp294-for-1-byte.c": {
+  "test": 9527
+ },
+ "programs/highest-score/three.py": {
+  "test": 9983
+ }
+}

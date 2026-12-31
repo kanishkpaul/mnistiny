@@ -1,0 +1,1 @@
+unsigned char b[999]="ûójdôQº>o¡òYƒ^#œX™aÜN”bİ–§ŞÎçL-Tìyà‹R•r¼BŞV!";float s,m;a,k,f;main(j){read(3,b+70,8);read(0,b+84,784);for(;k++<10;s>m?m=s,a=k:0)for(s=1e8,f=78;f--;)for(j=783;--j;)s+=b[j+85]*(b[j+f%3*85+2]-b[j+f%4*55])*sin(j%28*(f%5)*.08+j*(f%7-3)*.006+b[f]*k*k);putchar(a+47);}

@@ -1,0 +1,11 @@
+data/
+check/cache/
+programs/highest-score/w
+programs/highest-score/networks/
+__pycache__/
+.venv/
+*.npy
+*.f32
+*.so
+out/
+.DS_Store

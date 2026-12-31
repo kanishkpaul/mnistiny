@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these programs or results, please cite them as below."
+title: "mnistiny: tiny MNIST classifiers in ten categories"
+type: software
+authors:
+  - family-names: Paul
+    given-names: Kanishk
+    alias: kanishkpaul
+version: 1.0.0
+date-released: 2026-12-31
+license: MIT
+repository-code: "https://github.com/kanishkpaul/mnistiny"
+url: "https://github.com/kanishkpaul/mnistiny"
+keywords: [MNIST, code golf, tiny models, symbolic, Jelly, APL, handwritten digits]
+abstract: "Very small programs that classify MNIST digits, from a 15-byte Scribble program to a 2 MB network vote, with a scorer that reruns each file in its original interpreter."
