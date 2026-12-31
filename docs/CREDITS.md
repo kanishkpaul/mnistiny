@@ -22,7 +22,7 @@ Almost everything here stands on someone else's idea. What was used, and where:
 | [Dennis Mitchell](https://github.com/DennisMitchell/jellylanguage) | the Jelly language | jelly, ninety-nine, probability |
 | [paperpaper886](https://github.com/paperpaper886/mnist-byte-golf-bench) | the benchmark, its rules and its extra tests | everything |
 
-Data: [MNIST](http://yann.lecun.com/exdb/mnist/) (LeCun, Cortes, Burges), [QMNIST](https://github.com/facebookresearch/qmnist) (Yadav and Bottou), [MNIST-C](https://zenodo.org/records/3239543) (Mu and Gilmer).
+Data: [MNIST](https://huggingface.co/datasets/ylecun/mnist) (LeCun, Cortes, Burges), [QMNIST](https://github.com/facebookresearch/qmnist) (Yadav and Bottou), [MNIST-C](https://zenodo.org/records/3239543) (Mu and Gilmer).
 
 Not included, only downloaded by scripts: the three interpreters, the data and the 2020 networks. λM's interpreter is under MIT + No Capture 1.1. Scribble, MnistSimpleCNN and S0ME2's repository state no licence.
 
